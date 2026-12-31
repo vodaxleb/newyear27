@@ -557,7 +557,7 @@ function tick(){
   const locked = CONFIG.lockFinal && d > 0 && !manualFinalUnlock;
   $("finalBtn").disabled = locked;
   $("finalBtn").textContent = locked ? "Откроется в полночь 🔒" : "Открыть";
-  $("fsub").textContent = locked ? "Оно уже здесь, но откроется ровно в полночь." : "Самое важное я оставил на конец.";
+  $("fsub").textContent = locked ? "Оно уже здесь, но откроется ровно в полночь." : "Поздравление я оставил на конец.";
 }
 tick(); setInterval(tick, 1000);
 
